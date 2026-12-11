@@ -29,7 +29,7 @@ Sometimes I like to write some random code. And play around with Linux. Occasion
     <img alt="WireGuard" src="https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white">
     <br>
     <img alt="NestJS" src="https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white">
-    <h5>I also know HTML, CSS, basic C++, and many other things I deemed not worth listing.</h5>
+    <h6>I also know HTML, CSS, basic C++, and many other things I deemed not worth listing.</h6>
 </div>
 
 ### 📫 Contact
