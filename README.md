@@ -34,6 +34,6 @@ Sometimes I like to write some random code. And play around with Linux. Occasion
 
 ### 📫 Contact
 
-- Matrix: [niliby@niliby.eu](https://matrix.to/#/@niliby:niliby.eu)
+- Matrix: [@niliby:niliby.eu](https://matrix.to/#/@niliby:niliby.eu)
 - Email: [niliby@outlook.com](mailto:niliby@outlook.com)
 - Discord: @niliby
